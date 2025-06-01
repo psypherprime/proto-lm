@@ -1,2 +1,2 @@
 # proto-lm
-Creating my first language model
+Creating a Small Language Model from Scratch for the compute scarce people like me.
