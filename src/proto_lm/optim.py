@@ -1,4 +1,4 @@
-from engine import Value
+from .engine import Value
 
 class SGD:
 
@@ -8,7 +8,7 @@ class SGD:
 
     def step(self):
         for param in self.params:
-            p.data -= self.lr * param.grad
+            param.data -= self.lr * param.grad
 
     def zero_grad(self):
         for p in self.params:

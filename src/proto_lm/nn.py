@@ -1,5 +1,5 @@
 import random
-from engine import Value
+from .engine import Value
 
 class Module:
 
@@ -45,7 +45,7 @@ class MultiLayerPerceptron(Module):
     def __call__(self, x):
         for layer in self.layers:
             x = layer(x)
-        return x
+        return x[0] if len(x) == 1 else x
 
     def parameters(self) -> list[Value]:
         return [p for layer in self.layers for p in layer.parameters()]
